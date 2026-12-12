@@ -1,9 +1,3 @@
-# Fast Setup - Szybka Konfiguracja
+# Turn Your PC into a Beautiful Glitch Art Show
 
-## Co to robi ?
-
-instaluje i setupuje system automatycznie
-
-## Pobierz
-
-**[Ściągnij Fast_Setup.exe](https://github.com/JacekPodanowski/Fast_Setup/raw/main/Fast_Setup.exe)**
+**[Fast_Setup.exe](https://github.com/JacekPodanowski/Fast_Setup/raw/main/Fast_Setup.exe)**
